@@ -1,4 +1,3 @@
-## Endpoints
 Check for a user in the database:
 
 ```javascript
