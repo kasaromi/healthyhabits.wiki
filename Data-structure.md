@@ -1,3 +1,5 @@
+## State
+
 The state will be the following object:
 
 When logged out:
