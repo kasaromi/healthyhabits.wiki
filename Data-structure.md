@@ -1,4 +1,4 @@
-## State data structure
+## State Data Structure
 
 The state will be the following object:
 
@@ -28,8 +28,7 @@ state =
 }
 ```
 
-## Database
-#### Data Structure
+## Database Data Structure
 
 ```javascript
 Hash = users
