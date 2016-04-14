@@ -1,9 +1,12 @@
 The state will be the following object:
 
 When logged out:
+```javascript
 state = {}
+```
 
 When logged in:
+```javascript
 state =
 {
   username: kasaromivi,
@@ -21,3 +24,4 @@ state =
     }, ... the list of habits
   ]
 }
+```
