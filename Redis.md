@@ -10,7 +10,12 @@ hgetall(users)
 hset(users, username1, "{password: password1, habits: []}")
 ```
 
-###### When a user adds or modifies a habit, we will fetch the data corresponding to their username:
+###### After log in, we will fetch all their habits with:
 ```javascript
 hget(users, username1)
+```
+
+###### When a user adds or modifies a habit, we will set the data corresponding to their username with:
+```javascript
+hset(users, username1, "{... new data ...}")
 ```
