@@ -1,13 +1,13 @@
-## State
+## State data structure
 
 The state will be the following object:
 
-When logged out:
+###### When logged out:
 ```javascript
 state = {}
 ```
 
-When logged in:
+###### When logged in:
 ```javascript
 state =
 {
@@ -27,3 +27,24 @@ state =
   ]
 }
 ```
+
+## Database
+#### Data Structure
+
+Hash = users
+key = username1
+value = {
+          password: password1,
+          habits: [their habits array]
+        }
+
+#### Redis functions
+
+###### When a new user signs up, check if their username is taken or not with:
+hgetall(users)
+
+###### With an available username, store it with an empty habits array:
+hset(users, username1, "{password: password1, habits: []}")
+
+###### When a user adds or modifies a habit, we will fetch the data corresponding to their username:
+hget(users, username1)
