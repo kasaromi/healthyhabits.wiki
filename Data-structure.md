@@ -31,10 +31,10 @@ state =
 ## Database Data Structure
 
 ```javascript
-Hash = users
-key = username1
-value = {
-          password: password1,
-          habits: [their habits array]
+
+users: { myusername: { 
+               password: mypassword,
+               habits: ['myhabitsarray']
+               }
         }
 ```
