@@ -2,7 +2,7 @@
 
 ###### When a new user signs up, check if their username is taken or not with:
 ```javascript
-hgetall(users)
+hgetall('users')
 ```
 
 ###### With an available username, store it with an empty habits array:
