@@ -5,7 +5,7 @@ url: '/checkUser'
 payload: {username: kasaromivi}
 ```
 
-Add user to databse:
+Add user to database:
 
 ```javascript
 url: '/addUser'
