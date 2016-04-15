@@ -2,4 +2,6 @@
 
 ## Homepage
 
-## Rewards page
+## Habit Rewards page
+
+## Add Habit page (form)
