@@ -15,7 +15,7 @@ state =
   habits: [
     {
       name: 'practice coding every day for one week',
-      frequency: ['17/04/2016', '18/04/2016', '19/04/2016', '20/04/2016'],
+      frequency: daily,
       startDate: '14/04/2016',
       endDate: '20/04/2016',
       completedDates: ['14/04/2016', '15/04/2016']
