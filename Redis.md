@@ -1,21 +1,13 @@
-#### Redis functions
+### Redis structure
 
-###### When a new user signs up, check if their username is taken or not with:
-```javascript
-hgetall('users')
-```
+users user1 [{
+  habitName: swimming,
+  previousDates: [{d100000: true}, {d100000: false},...]
+  friendNo: '+44...',
+  friendName: 'Rob',
+  startDate: '10000'
+}, ...
+]
 
-###### With an available username, store it with an empty habits array:
-```javascript
-hset('users', 'username1', "{password: password1, habits: []}")
-```
+### Redis Functions
 
-###### After log in, we will fetch all their habits with:
-```javascript
-hget('users', 'username1')
-```
-
-###### When a user adds or modifies a habit, we will set the data corresponding to their username with:
-```javascript
-hset('users', 'username1', "{... new data ...}")
-```
