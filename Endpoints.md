@@ -7,7 +7,7 @@ payload: {username: kasarovi}
 response: [{
   actions: {
     name: swimming
-    startDate: 100000000000 (miliseconds)
+    startDate: '100000000000' (miliseconds)
     datesAttempted: [{d10000000001: true}, {d1000...]
 ]
 ```
