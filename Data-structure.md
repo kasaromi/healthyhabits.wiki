@@ -3,7 +3,6 @@
 The state will be the following object:
 
 ```javascript
-state =
 {
   username: kasaromivi,
   habits: [
