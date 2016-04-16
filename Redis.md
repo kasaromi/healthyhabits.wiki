@@ -18,5 +18,9 @@ addNewAction(client, username, action)
 ```
 
 ```javascript
-getAllActions(client, username)
+getUserActions(client, username)
+```
+
+```javascript
+completeDailyAction(client, username, status)
 ```
