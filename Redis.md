@@ -13,3 +13,4 @@ users user1 [{
 
 ### Redis Functions
 
+addNewAction(client, username, action)
