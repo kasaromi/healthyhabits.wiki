@@ -4,7 +4,12 @@ Check for a user in the database:
 url: '/checkUser'
 method: 'post'
 payload: {username: kasarovi}
-response: true/false (available/not)
+response: [{
+  actions: {
+    name: swimming
+    startDate: 100000000000 (miliseconds)
+    datesAttempted: [{d10000000001: true}, {d1000...]
+]
 ```
 
 Add user to database:
