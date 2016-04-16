@@ -1,5 +1,6 @@
 ### Redis structure
 
+```javascript
 users user1 [{
   habitName: swimming,
   previousDates: [{d100000: true}, {d100000: false},...]
@@ -8,6 +9,7 @@ users user1 [{
   startDate: '10000'
 }, ...
 ]
+```
 
 ### Redis Functions
 
