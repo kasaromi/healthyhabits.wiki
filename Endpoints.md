@@ -1,17 +1,3 @@
-Check for a user in the database:
-
-```javascript
-url: '/checkUser'
-method: 'post'
-payload: {username: kasarovi}
-response: [{
-  actions: {
-    name: swimming
-    startDate: '100000000000' (miliseconds)
-    datesAttempted: [{d10000000001: true}, {d1000...]
-]
-```
-
 Add user to database:
 
 ```javascript
