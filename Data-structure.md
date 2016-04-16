@@ -2,12 +2,6 @@
 
 The state will be the following object:
 
-###### When logged out:
-```javascript
-state = {}
-```
-
-###### When logged in:
 ```javascript
 state =
 {
@@ -26,15 +20,4 @@ state =
     }, ... the list of habits
   ]
 }
-```
-
-## Database Data Structure
-
-```javascript
-
-users: { myusername: { 
-               password: mypassword,
-               habits: ['myhabitsarray']
-               }
-        }
 ```
