@@ -1,17 +1,17 @@
 Add a habit:
 
 ```javascript
-url: '/addNewHabit'
+url: '/addNewAction'
 method: 'post'
-payload: {username: kasaromivi, habit: [habit info...]}
+payload: {username: kasaromivi, action: [action info...]}
 response: 'habit added'
 ```
 
 Get all habits for user:
 
 ```javascript
-url: '/getAllHabits'
+url: '/getAllActions'
 method: 'post'
 payload: {username: kasaromivi}
-response: 'habit completed'
+response: 'action completed'
 ```
