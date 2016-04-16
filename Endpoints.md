@@ -1,12 +1,3 @@
-Add user to database:
-
-```javascript
-url: '/addUser'
-method: 'post'
-payload: {username: kasaromivi, password: password1}
-response: 'user added'
-```
-
 Add a habit:
 
 ```javascript
@@ -16,11 +7,11 @@ payload: {username: kasaromivi, habit: [habit info...]}
 response: 'habit added'
 ```
 
-Complete a habit for the day:
+Get all habits for user:
 
 ```javascript
-url: '/completedHabit'
+url: '/getAllHabits'
 method: 'post'
-payload: {username: kasaromivi, habit: habitName}
+payload: {username: kasaromivi}
 response: 'habit completed'
 ```
