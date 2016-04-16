@@ -1,7 +1,7 @@
-## Log in page
+#### Log in page
 
-## Homepage
+#### Homepage
 
-## Habit Rewards page
+#### Habit Rewards page
 
-## Add Habit page (form)
+#### Add Habit page (form)
