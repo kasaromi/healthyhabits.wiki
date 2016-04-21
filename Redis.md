@@ -1,12 +1,36 @@
 ### Redis structure
 
 ```javascript
-users user1 [{
-  habitName: swimming,
-  previousDates: [{d100000: true}, {d100000: false},...]
-  friendNo: '+44...',
-  friendName: 'Rob',
-  startDate: '10000'
+hash - users 
+
+{
+	Sam :  [ { 	habit: ‘swimming’ ,
+					sponsor: ‘rob’,
+					sponsorNum: 65974439,
+					startDate: Date.now( ),
+					DaysCompleted: [ bool, bool, bool, bool, bool ] }, 
+				
+				{ 	habit: ‘running’ ,
+					sponsor: ‘kat’,
+					sponsorNum: 12345678,
+					startDate: Date.now( ),
+					DaysCompleted: [ bool, bool, bool, bool, bool ] 
+				}, 
+	
+	Rob : [ { 	habit: ‘coding’ ,
+					sponsor: ‘kat’,
+					sponsorNum: 65974439,
+					startDate: Date.now( ),
+					DaysCompleted: [ bool, bool, bool, bool, bool ]
+				 }, 
+				
+				{ 	habit: ‘jumping’ ,
+					sponsor: ‘sam’,
+					sponsorNum: 12345678,
+					startDate: Date.now( ),
+					DaysCompleted: [ bool, bool, bool, bool, bool ] }, 
+				}
+
 }, ...
 ]
 ```
