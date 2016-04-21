@@ -35,6 +35,8 @@ hash - users
 ]
 ```
 
+daysCompleted will be empty at start and will push in bool value everyday we need to
+
 ### Redis Functions
 
 ```javascript
